@@ -1,0 +1,22 @@
+* Project: launch the new website
+** TODO [#A] Write the intro for the landing page
+   The top section still needs a headline and a short intro paragraph.
+** TODO Design review
+*** DONE Collect feedback on the first mockup
+*** TODO Get sign-off for the design
+* Personal
+** Reading
+*** DONE Finish the Emacs manual intro
+*** TODO [#C] Start the org-mode tutorial
+** Errands
+*** TODO Renew the library books
+*** DONE Pick up the parcel
+* Learning Emacs
+** Movement
+*** DONE Memorize the word-motion keys
+*** TODO Practice the org speed keys
+** Org-mode
+*** TODO [#A] Build a daily capture habit
+*** TODO Try the agenda view across files
+
+
